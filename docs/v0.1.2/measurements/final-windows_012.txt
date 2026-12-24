@@ -1,0 +1,30 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+pilot 42 late 0 finish 93.5282134384099 rank 3 hits 0 falls 0
+pilot 17 late 0 finish 92.4810700291671 rank 3 hits 0 falls 0
+pilot 113 late 0 finish 92.4270832991859 rank 2 hits 0 falls 0
+pilot 915 late 19 finish 91.7602584797068 rank 1 hits 0 falls 0
+pilot 8108 late 1 finish 91.2609616482297 rank 2 hits 0 falls 0
+pilot 1001 late 96 finish 93.619706380168 rank 5 hits 0 falls 0
+pilot 1002 late 0 finish 93.9156230470185 rank 4 hits 0 falls 0
+pilot 1003 late 30 finish 98.2851440267063 rank 5 hits 0 falls 1
+pilot 1004 late 0 finish 92.1122236093664 rank 3 hits 0 falls 0
+pilot 1005 late 201 finish 92.9371698047147 rank 2 hits 0 falls 0
+pilot 1006 late 30 finish 97.917528561626 rank 6 hits 0 falls 1
+pilot 1007 late 0 finish 93.47855052506 rank 4 hits 0 falls 0
+pilot 1008 late 303 finish 92.054750470479 rank 2 hits 0 falls 0
+pilot 1009 late 0 finish 98.0218540263356 rank 6 hits 0 falls 1
+pilot 1010 late 58 finish 93.584170228988 rank 3 hits 0 falls 0
+pilot 1011 late 0 finish 93.2743705722677 rank 3 hits 0 falls 0
+pilot 1012 late 0 finish 98.6198806185139 rank 5 hits 0 falls 1
+pilot 1013 late 0 finish 97.1509127006577 rank 4 hits 0 falls 1
+pilot 1014 late 0 finish 97.1493789054806 rank 4 hits 0 falls 1
+pilot 1015 late 145 finish 92.3314699735999 rank 1 hits 0 falls 0
+pilot 1016 late 75 finish 92.8335308733518 rank 4 hits 0 falls 0
+pilot 1017 late 0 finish 102.692083507556 rank 6 hits 0 falls 2
+pilot 1018 late 34 finish 92.2244318085143 rank 2 hits 0 falls 0
+pilot 1019 late 0 finish 91.6044429000019 rank 1 hits 0 falls 0
+pilot 1020 late 6 finish 91.5221090864093 rank 1 hits 0 falls 0
+trace 42 late 71 finish 91.0507862253773 rank 3 hits 0 falls 0
+key_replay 42 late 71 finish 91.0507862253773 rank 3 hits 0 falls 0
+Races 27 delay trials 798 failures 0

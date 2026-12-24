@@ -1,0 +1,45 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Rift Riders 0.1 ready
+FAIL first J held=false
+FAIL first L held=false
+FAIL first U held=false
+FAIL first O held=false
+FAIL first Space held=false
+FAIL first J held=false
+FAIL first L held=false
+FAIL first K held=false
+FAIL first O held=false
+FAIL first B held=false
+FAIL first after lost keyup run
+FAIL offer -1 [2, 0, 2]
+FAIL offer -1 [1.5, 1.22, 2]
+FAIL offer -1 [2.15, 1.3, 2]
+FAIL car
+FAIL busy spent
+FAIL offer 1 [2, 0, 2]
+FAIL offer 1 [1.5, 1.22, 2]
+FAIL offer 1 [2.15, 1.3, 2]
+FAIL car
+FAIL busy spent
+pause node 0 drift 0.74933624267578
+FAIL locked pause0
+pause node 1 drift 0.70433807373047
+FAIL locked pause1
+pause node 2 drift 0.239990234375
+FAIL locked pause2
+pause node 3 drift 0.74933624267578
+FAIL locked pause3
+FAIL locked fov pause
+results node 0 drift 0.74933624267578
+FAIL locked results0
+results node 1 drift 0.70433807373047
+FAIL locked results1
+results node 2 drift 0.239990234375
+FAIL locked results2
+results node 3 drift 0.74933624267578
+FAIL locked results3
+FAIL locked fov results
+FOV 1/6s [52.9090538024902, 58.981819152832, 63.723316192627]
+FAIL delta FOV
+Regression checks=309 failures=32

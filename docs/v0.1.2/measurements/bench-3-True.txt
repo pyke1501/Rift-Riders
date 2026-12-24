@@ -1,0 +1,20 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 621.47 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce GTX 1650
+
+GPU NVIDIA GeForce GTX 1650
+Rift Riders 0.1.2 ready
+CAPTURE user://title-1798099259-5902649-1.png frame 208 wait/read/encode/write_us 6859 11316 91921 925 ok true
+CAPTURE user://count-1798099264-10880187-2.png frame 914 wait/read/encode/write_us 6356 9458 252305 2391 ok true
+CAPTURE user://pause-1798099267-13796494-3.png frame 1334 wait/read/encode/write_us 6776 8629 185023 796 ok true
+CAPTURE user://run-1798099272-19105606-4.png frame 2098 wait/read/encode/write_us 6692 11514 258609 1185 ok true
+CAPTURE user://run-1798099279-26156811-5.png frame 3112 wait/read/encode/write_us 6476 7974 278572 1035 ok true
+CAPTURE user://run-1798099290-37489756-6.png frame 4742 wait/read/encode/write_us 6753 7593 246235 961 ok true
+CAPTURE user://run-1798099310-56990287-7.png frame 7550 wait/read/encode/write_us 7092 7758 236438 995 ok true
+CAPTURE user://run-1798099338-84913112-8.png frame 11569 wait/read/encode/write_us 6892 7735 228810 1013 ok true
+CAPTURE user://run-1798099355-102496656-9.png frame 14101 wait/read/encode/write_us 6757 7593 251397 1036 ok true
+CAPTURE user://results-1798099363-110059130-10.png frame 15190 wait/read/encode/write_us 6389 7928 148965 938 ok true
+
+SHA256 source=F75FF5B0F1BA7221371A32A5C4F84BA9EA1522CCDA5BB47BCB20E3ECC3AB855C copy=F75FF5B0F1BA7221371A32A5C4F84BA9EA1522CCDA5BB47BCB20E3ECC3AB855C
+
+Finished 91.0507862253773 rank 3 falls 0
+Record 91.0507862253773 restored

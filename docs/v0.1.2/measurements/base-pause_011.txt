@@ -1,0 +1,8 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Rift Riders 0.1.1 ready
+U held, pending before pause = -2
+Paused mode = pause U released inside pause
+Between alpha .05 and .95 paused: bike movement m=0.0 FOV difference=0.0
+Mode = run first new U pending = -2 (expected -2)
+Second new U pending = -2

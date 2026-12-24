@@ -1,0 +1,14 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Rift Riders 0.1.1 ready
+pause node 0 drift 0.0
+pause node 1 drift 0.0
+pause node 2 drift 0.0
+pause node 3 drift 0.0
+results node 0 drift 0.0
+results node 1 drift 0.0
+results node 2 drift 0.0
+results node 3 drift 0.0
+FOV 1/6s [58.9823837280273, 58.9823837280273, 58.9823837280273]
+Max grip gap 0.00000183060024
+Regression checks=1247 failures=0

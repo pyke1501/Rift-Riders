@@ -1,0 +1,6 @@
+.sdk/
+.work/
+dist/
+game/.godot/
+game/export_credentials.cfg
+*.tmp

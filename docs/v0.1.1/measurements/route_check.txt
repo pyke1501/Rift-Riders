@@ -1,0 +1,9 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Window ends 4.23333333333332
+W only, 15 s: s=321.189460231618 m windows [0.33000001311302] falls=0
+oncoming 101 s=647.7 min roof ray above grade=1.45 min d=-3.4
+oncoming 104 s=1279.9 min roof ray above grade=1.48 min d=-9.0
+oncoming 107 s=1983.1 min roof ray above grade=1.45 min d=-3.4
+oncoming 110 s=2631.7 min roof ray above grade=1.46 min d=-3.5
+oncoming 113 s=3258.0 min roof ray above grade=1.45 min d=-3.5

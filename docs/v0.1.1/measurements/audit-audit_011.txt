@@ -1,0 +1,36 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Triangles of first chunk 5384
+car 101 dynamic blocked 0/2 synthetic truck true boost TTC=1.946
+Seed 42 car 101 s=647.70 speed=166.9 TTC=2.36 lamp/roof heights ["clear", "clear"]
+Static obstruction s=1279.9 d=-4.5 h=0.78
+Static obstruction s=1279.9 d=-4.5 h=1.45
+car 104 dynamic blocked 0/2 synthetic truck true boost TTC=1.845
+Seed 42 car 104 s=1279.86 speed=173.7 TTC=2.15 lamp/roof heights ["clear", "clear"]
+car 107 dynamic blocked 0/2 synthetic truck true boost TTC=1.993
+Seed 42 car 107 s=1983.09 speed=176.0 TTC=2.33 lamp/roof heights ["clear", "clear"]
+car 110 dynamic blocked 0/2 synthetic truck true boost TTC=1.854
+Seed 42 car 110 s=2631.69 speed=169.4 TTC=2.20 lamp/roof heights ["clear", "clear"]
+car 113 dynamic blocked 0/2 synthetic truck true boost TTC=1.875
+Seed 42 car 113 s=3258.04 speed=168.4 TTC=2.24 lamp/roof heights ["clear", "clear"]
+new 42 offered=347 punch=276 only=71 wrong=0
+seed 42 any_kick_ticks=516 no_punch_ticks=83 busy_ticks=0 offered_side_ticks=388 punch_out_of_range=80 spans_ticks=[11, 56, 51, 5, 39, 12, 28, 130, 184]
+new 17 offered=74 punch=45 only=29 wrong=0
+seed 17 any_kick_ticks=118 no_punch_ticks=29 busy_ticks=0 offered_side_ticks=91 punch_out_of_range=29 spans_ticks=[11, 66, 8, 13, 20]
+new 113 offered=239 punch=184 only=55 wrong=0
+seed 113 any_kick_ticks=338 no_punch_ticks=86 busy_ticks=0 offered_side_ticks=246 punch_out_of_range=58 spans_ticks=[11, 67, 64, 52, 20, 25, 13, 12, 12, 37, 25]
+new 915 offered=229 punch=178 only=51 wrong=0
+seed 915 any_kick_ticks=357 no_punch_ticks=81 busy_ticks=0 offered_side_ticks=256 punch_out_of_range=65 spans_ticks=[11, 67, 107, 3, 27, 22, 44, 28, 29, 19]
+new 8108 offered=135 punch=91 only=44 wrong=0
+seed 8108 any_kick_ticks=189 no_punch_ticks=57 busy_ticks=0 offered_side_ticks=139 punch_out_of_range=47 spans_ticks=[11, 35, 30, 7, 7, 2, 10, 87]
+Static obstruction s=270.0 d=-4.5 h=0.78
+Static obstruction s=270.0 d=0.0 h=0.78
+Static obstruction s=270.0 d=4.5 h=0.78
+Static obstruction s=1845.0 d=-4.5 h=0.78
+Static obstruction s=1845.0 d=-4.5 h=1.45
+Visibility nominal clear 10/10, additional blocked 7/52
+2m left: hint=2 punch=false kick=true
+During kick: hits=1 busy=true hint=0 balance=58.0
+First U after simulated pause release: -2 (expected -2)
+HUD total old=1120 labels=1024 punches=774 kick_only=250 bad_punch=0
+Audit failures=0

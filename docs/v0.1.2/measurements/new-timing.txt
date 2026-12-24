@@ -1,0 +1,8 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 621.47 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce GTX 1650
+
+GPU NVIDIA GeForce GTX 1650
+Rift Riders 0.1.2 ready
+CAPTURE user://title-1798097862-5444786-1.png frame 74 wait/read/encode/write_us 6475 9076 165715 884 ok true
+CAPTURE user://count-1798097864-7124229-2.png frame 316 wait/read/encode/write_us 6347 8058 232151 1271 ok true
+CAPTURE user://run-1798097867-9874534-3.png frame 712 wait/read/encode/write_us 6701 8196 241611 1240 ok true

@@ -1,0 +1,16 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Triangles of first chunk 5384
+Seed 42 car 101 s=647.70 speed=166.9 TTC=2.36 lamp/roof heights ["clear", "clear"]
+Seed 42 car 104 s=1279.86 speed=173.7 TTC=2.15 lamp/roof heights ["clear", "clear"]
+Seed 42 car 107 s=1983.09 speed=176.0 TTC=2.33 lamp/roof heights ["clear", "clear"]
+Seed 42 car 110 s=2631.69 speed=169.4 TTC=2.20 lamp/roof heights ["clear", "clear"]
+Seed 42 car 113 s=3258.04 speed=168.4 TTC=2.24 lamp/roof heights ["clear", "clear"]
+seed 42 any_kick_ticks=516 no_punch_ticks=83 busy_ticks=0 offered_side_ticks=388 punch_out_of_range=80 spans_ticks=[11, 56, 51, 5, 39, 12, 28, 130, 184]
+seed 17 any_kick_ticks=118 no_punch_ticks=29 busy_ticks=0 offered_side_ticks=91 punch_out_of_range=29 spans_ticks=[11, 66, 8, 13, 20]
+seed 113 any_kick_ticks=338 no_punch_ticks=86 busy_ticks=0 offered_side_ticks=246 punch_out_of_range=58 spans_ticks=[11, 67, 64, 52, 20, 25, 13, 12, 12, 37, 25]
+seed 915 any_kick_ticks=357 no_punch_ticks=81 busy_ticks=0 offered_side_ticks=256 punch_out_of_range=65 spans_ticks=[11, 67, 107, 3, 27, 22, 44, 28, 29, 19]
+seed 8108 any_kick_ticks=189 no_punch_ticks=57 busy_ticks=0 offered_side_ticks=139 punch_out_of_range=47 spans_ticks=[11, 35, 30, 7, 7, 2, 10, 87]
+2m left: hint=true punch=false kick=true
+During kick: hits=1 busy=true hint=true balance=58.0
+First U after simulated pause release: 0 (expected -2)

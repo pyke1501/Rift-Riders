@@ -1,0 +1,28 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 621.47 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce GTX 1650
+
+Rift Riders 0.1.1 ready
+kick at 0 s/d 620.67/1.50 gap 60.60 rank 4
+Impact tick 16 +0 balance 58.0 gap to recorded point=0.307 hits 1
+kick at 16 s/d 631.30/1.50 gap 54.23 rank 4
+Impact tick 17 +1 balance 58.0 gap to recorded point=0.493 hits 1
+Impact tick 19 +3 balance 58.0 gap to recorded point=1.769 hits 1
+Impact tick 22 +6 balance 58.0 gap to recorded point=3.727 hits 1
+kick at 33 s/d 642.46/1.02 gap 47.60 rank 4
+kick at 65 s/d 664.16/-0.74 gap 34.44 rank 4
+kick at 99 s/d 687.35/0.91 gap 20.32 rank 4
+Outcome kick t=2.617 s=728.03 d=-0.90 truck=722.87 rank=4 falls=0 bumps=0 hits=1 received=1
+coast at 0 s/d 620.67/1.50 gap 60.60 rank 4
+coast at 16 s/d 631.30/1.50 gap 54.23 rank 4
+coast at 33 s/d 642.39/1.50 gap 47.68 rank 4
+coast at 65 s/d 662.68/0.85 gap 35.92 rank 4
+First contact coast t=1.53333333333325 gap 26.9231574074055
+coast at 99 s/d 682.74/-1.23 gap 24.93 rank 4
+Outcome coast t=1.817 s=687.37 d=-1.17 truck=710.07 rank=5 falls=1 bumps=2 hits=0 received=0
+right at 0 s/d 620.67/1.51 gap 60.59 rank 4
+right at 16 s/d 631.56/2.52 gap 53.97 rank 4
+right at 33 s/d 643.39/3.67 gap 46.68 rank 4
+right at 65 s/d 666.34/4.05 gap 32.26 rank 4
+right at 99 s/d 691.64/4.07 gap 16.03 rank 4
+Outcome right t=2.367 s=724.08 d=4.09 truck=718.87 rank=4 falls=0 bumps=0 hits=0 received=0
+Duel failures=0

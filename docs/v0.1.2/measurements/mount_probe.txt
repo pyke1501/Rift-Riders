@@ -1,0 +1,13 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+  1 down=0.017 roll=  -0.0 hip=(0.000634, 0.824236, 0.18041) delta=0.001 visible=true
+ 32 down=0.533 roll= -75.6 hip=(2.011356, 0.288819, -0.790351) delta=0.034 visible=true
+ 71 down=1.183 roll= -75.6 hip=(2.063654, 0.635659, -0.628984) delta=0.039 visible=true
+116 down=1.933 roll= -70.0 hip=(1.48366, 0.491447, 0.456681) delta=0.033 visible=true
+136 down=2.267 roll=  -1.2 hip=(0.736476, 0.829508, 0.458187) delta=0.03 visible=true
+162 down=2.700 roll=   0.0 hip=(0.278519, 0.994, 0.220926) delta=0.04 visible=true
+176 down=2.933 roll=   0.0 hip=(0.01037, 0.841037, 0.197793) delta=0.006 visible=true
+180 down=3.000 roll=   0.0 hip=(0.0, 0.824, 0.1972) delta=0.0 visible=true
+181 down=0.000 roll=   0.0 hip=(0.0, 0.824, 0.197217) delta=0.0 visible=true
+182 down=0.000 roll=   0.0 hip=(0.0, 0.824, 0.197217) delta=0.0 visible=true
+peak hip change per tick m: 0.13886614143848  hidden ticks: 0

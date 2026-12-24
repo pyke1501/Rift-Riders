@@ -1,0 +1,17 @@
+import exit=0 Godot Engine v4.8.stable
+run_all exit=0 Failures 0
+regression_011 exit=0 Regression checks=1247 failures=0
+trace exit=0 Trace 5453 ticks
+pause_011 exit=0 first new U pending = -2
+audit_011 exit=0 punches=774 kick_only=250 bad_punch=0
+stats_011 exit=0 Sector stats
+route_check exit=0 Window ends
+duel exit=0 Duel failures=0
+mount_probe exit=0 hidden ticks: 0
+recovery_check exit=0 Recovery failures 0
+recovery_demo exit=0 Demo complete, two recoveries
+fleet_012 exit=0 Fleet failures=0
+impact_012 exit=0 Impact failures=0
+windows_012 exit=0 Races 27 delay trials 798 failures 0
+crest_012 exit=0 Sight samples 288
+scene exit=0 Rift Riders 0.1.2 ready

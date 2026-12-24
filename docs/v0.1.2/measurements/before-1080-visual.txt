@@ -1,0 +1,17 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 621.47 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce GTX 1650
+
+Rift Riders 0.1.1 ready
+capture menu (1920, 1080)
+capture start (1920, 1080)
+capture pack (1920, 1080)
+capture bend (1920, 1080)
+capture pause (1920, 1080)
+capture port (1920, 1080)
+capture visibility_medium (1920, 1080)
+capture visibility_low (1920, 1080)
+capture pass (1920, 1080)
+capture bridge (1920, 1080)
+capture finish (1920, 1080)
+capture results (1920, 1080)
+Visual race 93.5333333333293

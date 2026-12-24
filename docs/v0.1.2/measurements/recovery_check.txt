@@ -1,0 +1,23 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Model 0
+mount tick 181 local delta 0.0000169724226 guard 1.5
+side=1 peak stride 0.13886614143848 min ground -0.00072300434113 at 0.06666666666667 handle/seat max 0.0000002682209
+mount tick 181 local delta 0.0000169724226 guard 1.5
+side=-1 peak stride 0.13886614143848 min ground -0.00072300434113 at 0.06666666666667 handle/seat max 0.0000002682209
+Model 1
+mount tick 181 local delta 0.0000169724226 guard 1.5
+side=1 peak stride 0.13886614143848 min ground -0.00072300434113 at 0.06666666666667 handle/seat max 0.00000021696418
+mount tick 181 local delta 0.0000169724226 guard 1.5
+side=-1 peak stride 0.13886614143848 min ground -0.00072300434113 at 0.06666666666667 handle/seat max 0.00000029802322
+Model 2
+mount tick 181 local delta 0.0000169724226 guard 1.5
+side=1 peak stride 0.13886614143848 min ground -0.00072300434113 at 0.06666666666667 handle/seat max 0.00000024755667
+mount tick 181 local delta 0.0000169724226 guard 1.5
+side=-1 peak stride 0.13886614143848 min ground -0.00072300434113 at 0.06666666666667 handle/seat max 0.00000024755667
+Rift Riders 0.1.2 ready
+scene s=120.0 max world hip movement to tick 182 = 0.20782862603664
+scene s=1825.0 max world hip movement to tick 182 = 0.21198424696922
+scene s=3010.0 max world hip movement to tick 182 = 0.20727200806141
+scene s=4199.4 max world hip movement to tick 182 = 0.20727628469467
+Recovery failures 0

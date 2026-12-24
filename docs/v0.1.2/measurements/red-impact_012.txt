@@ -1,0 +1,116 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+Rift Riders 0.1.1 ready
+FAIL trail -2 +0
+FAIL anchor -2 +0
+move -2 +0 tip/historic 0.3070 tip/victim 0.3070 anchor_error 0.00012 link 0.3070
+FAIL anchor -2 +1
+FAIL trail -2 +1
+FAIL anchor -2 +1
+move -2 +1 tip/historic 0.4926 tip/victim 0.4032 anchor_error 0.66424 link 0.4926
+FAIL trail -2 +2
+FAIL anchor -2 +2
+FAIL trail -2 +2
+FAIL anchor -2 +2
+FAIL trail -2 +3
+FAIL anchor -2 +3
+FAIL trail -2 +3
+FAIL anchor -2 +3
+move -2 +3 tip/historic 1.7691 tip/victim 0.6205 anchor_error 1.99341 link 1.7691
+FAIL trail -2 +4
+FAIL anchor -2 +4
+FAIL trail -2 +4
+FAIL anchor -2 +4
+move -2 +4 tip/historic 2.4212 tip/victim 0.7302 anchor_error 2.65839 link 2.4213
+FAIL anchor -2 +5
+FAIL anchor -2 +5
+FAIL anchor -2 +6
+FAIL anchor -2 +6
+move -2 +6 tip/historic 3.7273 tip/victim 0.9429 anchor_error 3.98926 link 0.0000
+FAIL anchor -2 +7
+FAIL anchor -2 +7
+FAIL trail 2 +0
+FAIL anchor 2 +0
+move 2 +0 tip/historic 0.4377 tip/victim 0.4377 anchor_error 0.00006 link 0.4377
+FAIL anchor 2 +1
+FAIL trail 2 +1
+FAIL anchor 2 +1
+move 2 +1 tip/historic 0.5094 tip/victim 0.5385 anchor_error 0.66424 link 0.5094
+FAIL trail 2 +2
+FAIL anchor 2 +2
+FAIL trail 2 +2
+FAIL anchor 2 +2
+FAIL trail 2 +3
+FAIL anchor 2 +3
+FAIL trail 2 +3
+FAIL anchor 2 +3
+move 2 +3 tip/historic 1.7280 tip/victim 0.7551 anchor_error 1.99344 link 1.7280
+FAIL trail 2 +4
+FAIL anchor 2 +4
+FAIL trail 2 +4
+FAIL anchor 2 +4
+move 2 +4 tip/historic 2.3745 tip/victim 0.8637 anchor_error 2.65838 link 2.3745
+FAIL anchor 2 +5
+FAIL anchor 2 +5
+FAIL anchor 2 +6
+FAIL anchor 2 +6
+move 2 +6 tip/historic 3.6754 tip/victim 1.0747 anchor_error 3.98919 link 0.0000
+FAIL anchor 2 +7
+FAIL anchor 2 +7
+FAIL trail -1 +0
+FAIL anchor -1 +0
+move -1 +0 tip/historic 0.2613 tip/victim 0.2613 anchor_error 0.00006 link 0.2613
+FAIL anchor -1 +1
+FAIL trail -1 +1
+FAIL anchor -1 +1
+move -1 +1 tip/historic 0.6224 tip/victim 0.3130 anchor_error 0.66328 link 0.6224
+FAIL trail -1 +2
+FAIL anchor -1 +2
+FAIL trail -1 +2
+FAIL anchor -1 +2
+FAIL trail -1 +3
+FAIL anchor -1 +3
+FAIL trail -1 +3
+FAIL anchor -1 +3
+move -1 +3 tip/historic 1.9136 tip/victim 0.4091 anchor_error 1.99201 link 1.9135
+FAIL trail -1 +4
+FAIL anchor -1 +4
+FAIL trail -1 +4
+FAIL anchor -1 +4
+move -1 +4 tip/historic 2.5712 tip/victim 0.4523 anchor_error 2.65725 link 2.5712
+FAIL anchor -1 +5
+FAIL anchor -1 +5
+FAIL anchor -1 +6
+FAIL anchor -1 +6
+move -1 +6 tip/historic 3.8895 tip/victim 0.5296 anchor_error 3.99007 link 0.0000
+FAIL anchor -1 +7
+FAIL anchor -1 +7
+FAIL trail 1 +0
+FAIL anchor 1 +0
+move 1 +0 tip/historic 0.3638 tip/victim 0.3638 anchor_error 0.00000 link 0.3638
+FAIL anchor 1 +1
+FAIL trail 1 +1
+FAIL anchor 1 +1
+move 1 +1 tip/historic 0.6494 tip/victim 0.4161 anchor_error 0.66337 link 0.6494
+FAIL trail 1 +2
+FAIL anchor 1 +2
+FAIL trail 1 +2
+FAIL anchor 1 +2
+FAIL trail 1 +3
+FAIL anchor 1 +3
+FAIL trail 1 +3
+FAIL anchor 1 +3
+move 1 +3 tip/historic 1.9071 tip/victim 0.5124 anchor_error 1.99199 link 1.9071
+FAIL trail 1 +4
+FAIL anchor 1 +4
+FAIL trail 1 +4
+FAIL anchor 1 +4
+move 1 +4 tip/historic 2.5607 tip/victim 0.5556 anchor_error 2.65728 link 2.5606
+FAIL anchor 1 +5
+FAIL anchor 1 +5
+FAIL anchor 1 +6
+FAIL anchor 1 +6
+move 1 +6 tip/historic 3.8749 tip/victim 0.6328 anchor_error 3.99016 link 0.0000
+FAIL anchor 1 +7
+FAIL anchor 1 +7
+Impact failures=92
